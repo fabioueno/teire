@@ -19,6 +19,7 @@ var repo = fstest.MapFS{
 	"zsh/.zsh/10-env.zsh":    {Data: []byte("")},
 	"nvim/init.lua":          {Data: []byte("")},
 	"nvim/lua/plugins.lua":   {Data: []byte("")},
+	"pi/settings.json":       {Data: []byte("{}")},
 	"starship/starship.toml": {Data: []byte("")},
 	"myapp/config.toml":      {Data: []byte("")},
 }
