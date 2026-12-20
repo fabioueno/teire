@@ -22,6 +22,7 @@ these names is a package without an entry in `teire.toml`:
 | `kitty`     | `~/.config/kitty`     | `files`  |
 | `mise`      | `~/.config/mise`      | `files`  |
 | `nvim`      | `~/.config/nvim`      | `folder` |
+| `pi`        | `~/.pi/agent`         | `files`  |
 | `starship`  | `~/.config`           | `files`  |
 | `tmux`      | `~/.config/tmux`      | `files`  |
 | `vim`       | `~`                   | `files`  |

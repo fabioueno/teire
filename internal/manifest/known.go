@@ -20,6 +20,7 @@ var known = map[string]Package{
 	"kitty":     {Target: "~/.config/kitty", Strategy: Files},
 	"mise":      {Target: "~/.config/mise", Strategy: Files},
 	"nvim":      {Target: "~/.config/nvim", Strategy: Folder},
+	"pi":        {Target: "~/.pi/agent", Strategy: Files},
 	"starship":  {Target: "~/.config", Strategy: Files},
 	"tmux":      {Target: "~/.config/tmux", Strategy: Files},
 	"vim":       {Target: "~", Strategy: Files},

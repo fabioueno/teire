@@ -21,11 +21,12 @@ func TestPackagesFillsDefaultsForTheHost(t *testing.T) {
 func TestPackagesFillsKnownDefaults(t *testing.T) {
 	t.Parallel()
 
-	got, err := Packages(loadManifest(t, "resolve/empty.toml"), "", repoWith("nvim", "zsh"), home)
+	got, err := Packages(loadManifest(t, "resolve/empty.toml"), "", repoWith("nvim", "pi", "zsh"), home)
 
 	require.NoError(t, err)
 	assert.Equal(t, []ResolvedPackage{
 		{Name: "nvim", Source: "nvim", Target: home + "/.config/nvim", Strategy: Folder},
+		{Name: "pi", Source: "pi", Target: home + "/.pi/agent", Strategy: Files},
 		{Name: "zsh", Source: "zsh", Target: home, Strategy: Files},
 	}, got)
 }
